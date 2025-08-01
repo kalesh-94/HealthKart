@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="ISO-8859-1">
+  <title>Home - HealthKart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css_files/index.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="sidebar-toggle" onclick="toggleSidebar()">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="sidebar-menu">
+      <li><a href="index.html"><i class="fas fa-home"></i><span>Home</span></a></li>
+      <li><a href="02_admin/a_adminLogin.html"><i class="fas fa-user-shield"></i><span>Admin Login</span></a></li>
+      <li><a href="03_pharmacy/a_pharmacyRegister.html"><i class="fas fa-capsules"></i><span>Pharmacy Login</span></a></li>
+      <li><a href="04_user/a_userRegister.html"><i class="fas fa-user"></i><span>User Login</span></a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <h1>Welcome To HealthKart</h1>
+    <p>Track and request medicines easily.</p>
+  </div>
+
+  <script>
+    function toggleSidebar() {
+      document.querySelector('.sidebar').classList.toggle('collapsed');
+    }
+  </script>
+
+</body>
+</html>

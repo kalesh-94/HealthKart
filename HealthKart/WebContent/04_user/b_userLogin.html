@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<style>
+/* user-login.css - Premium Dark Theme */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(rgba(10,10,10,0.85), rgba(10,10,10,0.85)),
+              url('https://c8.alamy.com/comp/2PHY53J/medical-technology-concept-the-doctor-presses-virtual-2PHY53J.jpg')
+              no-repeat center center fixed;
+  background-size: cover;
+  color: #e0f7fa;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #1de9b6;
+  text-shadow: 1px 1px 8px rgba(0,0,0,0.9);
+  margin-bottom: 30px;
+}
+
+form {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.03);
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 255, 213, 0.1);
+  backdrop-filter: blur(4px);
+  max-width: 400px;
+  width: 100%;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #b2ebf2;
+  text-align: left;
+}
+
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1c1c1c;
+  color: #e0f7fa;
+  box-shadow: inset 0 0 5px rgba(0,255,213,0.2);
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px 25px;
+  font-size: 1em;
+  font-weight: bold;
+  background: linear-gradient(135deg, #1de9b6, #00bfa5);
+  color: #000;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 255, 213, 0.4);
+  transition: 0.3s ease all;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 255, 213, 0.6);
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #80deea;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #1de9b6;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  form {
+    padding: 20px;
+    width: 90%;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+}
+
+
+
+
+</style>
+<body>
+	<center>
+	<h1>User Login</h1>
+	<form action="/HealthKart/userLogin" method="post">
+	
+<label>Email:</label>
+<input type="email" name="usemail" placeholder="Enter Your Email" required="required">
+<br><br>
+<label>Password:</label>
+<input type="password" name="uspassword" placeholder="Enter Your password" required="required">
+<br><br>
+	
+	<button type="submit">Login</button>
+	
+	
+	</form>
+	
+	<br><br>
+<a href="/HealthKart/index.html">Back to Dashboard</a>
+	</center>
+</body>
+</html>
